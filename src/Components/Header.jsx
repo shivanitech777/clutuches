@@ -6,7 +6,7 @@ const Header = () => {
       <div className='max-w-7xl mx-auto flex justify-between items-center'>
         <div >
           <span className='text-2xl font-serif'>C L U T C H</span>
-          <p className='text-xs flex items-center justify-center'>  "Style You Can Hold"</p>
+          <p className='text-xs flex items-center justify-center'> &quot;Style You Can Hold&quot;</p>
         </div>
         
         <div className='flex items-center justify-center gap-60'>
